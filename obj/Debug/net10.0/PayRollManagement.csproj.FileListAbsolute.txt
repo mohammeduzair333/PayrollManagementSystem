@@ -1,0 +1,14 @@
+/Users/mohammeduzair/Documents/C#/PayRollManagement/PayRollManagement/bin/Debug/net10.0/PayRollManagement
+/Users/mohammeduzair/Documents/C#/PayRollManagement/PayRollManagement/bin/Debug/net10.0/PayRollManagement.deps.json
+/Users/mohammeduzair/Documents/C#/PayRollManagement/PayRollManagement/bin/Debug/net10.0/PayRollManagement.runtimeconfig.json
+/Users/mohammeduzair/Documents/C#/PayRollManagement/PayRollManagement/bin/Debug/net10.0/PayRollManagement.dll
+/Users/mohammeduzair/Documents/C#/PayRollManagement/PayRollManagement/bin/Debug/net10.0/PayRollManagement.pdb
+/Users/mohammeduzair/Documents/C#/PayRollManagement/PayRollManagement/obj/Debug/net10.0/PayRollManagement.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mohammeduzair/Documents/C#/PayRollManagement/PayRollManagement/obj/Debug/net10.0/PayRollManagement.AssemblyInfoInputs.cache
+/Users/mohammeduzair/Documents/C#/PayRollManagement/PayRollManagement/obj/Debug/net10.0/PayRollManagement.AssemblyInfo.cs
+/Users/mohammeduzair/Documents/C#/PayRollManagement/PayRollManagement/obj/Debug/net10.0/PayRollManagement.csproj.CoreCompileInputs.cache
+/Users/mohammeduzair/Documents/C#/PayRollManagement/PayRollManagement/obj/Debug/net10.0/PayRollManagement.dll
+/Users/mohammeduzair/Documents/C#/PayRollManagement/PayRollManagement/obj/Debug/net10.0/refint/PayRollManagement.dll
+/Users/mohammeduzair/Documents/C#/PayRollManagement/PayRollManagement/obj/Debug/net10.0/PayRollManagement.pdb
+/Users/mohammeduzair/Documents/C#/PayRollManagement/PayRollManagement/obj/Debug/net10.0/PayRollManagement.genruntimeconfig.cache
+/Users/mohammeduzair/Documents/C#/PayRollManagement/PayRollManagement/obj/Debug/net10.0/ref/PayRollManagement.dll
